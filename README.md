@@ -129,7 +129,10 @@ O botão **Fases** abre qualquer fase que já foi liberada. O progresso fica sal
 
 O Caio já está pensando nas próximas versões:
 
-- [ ] **Modo de 2 jogadores:** pra jogar junto com os amiguinhos, dois dragões no mesmo computador. *(em planejamento)*
+- [ ] **Modo de 2 jogadores:** pra jogar junto com os amiguinhos, dois dragões no mesmo computador. *(ideia do Caio, em planejamento)*
+- [ ] **Gráficos em 3D:** deixar o jogo mais realista e mais bonito, com o dragão e os cenários em 3D. *(ideia do Caio, em planejamento)*
+
+Pra fazer essas ideias, o código pode deixar de ser um arquivo só e ser dividido em pastas, com HTML, CSS e JavaScript separados, e usar outras bibliotecas se precisar. A única regra é que o jogo continue abrindo direto pelo link do GitHub Pages, sem instalar nada. As regras completas estão em [`CLAUDE.md`](CLAUDE.md).
 
 ## Para quem quer ver o código
 
