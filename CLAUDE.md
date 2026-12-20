@@ -1,6 +1,10 @@
 # Dragão Comilão: regras do projeto
 
-Jogo de navegador inventado pelo Caio (7 anos), feito com o pai dele. As ideias do jogo vêm do Caio. Quando uma ideia nova entrar no README, diga que é ideia dele.
+Jogo de navegador inventado pelo Caio (7 anos), feito com o pai dele.
+
+## Ideias novas: sempre perguntar de quem é
+
+Sempre que alguém der uma ideia nova pra entrar no planejamento ("Próximas ideias" no README e aqui embaixo), pergunte antes de anotar: **"Essa ideia é do papai ou do Caio?"** Não presuma. Use a resposta pra marcar a ideia, por exemplo *(ideia do Caio, em planejamento)* ou *(ideia do papai, em planejamento)*. Se a resposta for "dos dois", marque *(ideia do Caio e do papai)*.
 
 ## Regra principal
 
@@ -30,10 +34,10 @@ Hoje o jogo inteiro está em `index.html`. Isso pode mudar quando for preciso (p
 - Música e efeitos gerados pela Web Audio API, com botão pra ligar e desligar o som.
 - Progresso e recorde salvos no `localStorage` (`dragao-fases`, `dragao-som`).
 
-## Próximas ideias (do Caio)
+## Próximas ideias
 
-- Modo de 2 jogadores no mesmo computador.
-- Gráficos em 3D, mais realistas e bonitos.
+- Modo de 2 jogadores no mesmo computador. *(ideia do Caio)*
+- Gráficos em 3D, mais realistas e bonitos. *(ideia do Caio)*
 
 ## Antes de subir uma mudança
 
