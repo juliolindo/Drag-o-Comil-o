@@ -138,6 +138,9 @@ Pra fazer essas ideias, o código pode deixar de ser um arquivo só e ser dividi
 
 O jogo inteiro está em um único arquivo, o [`index.html`](index.html), com desenhos, música e fases. Ele usa só HTML, CSS e JavaScript, com os desenhos feitos em canvas e o som pela Web Audio API. Dá pra baixar o arquivo e abrir direto no navegador, mesmo sem internet.
 
+- [`historico/`](historico/) guarda a conversa em que o jogo foi criado, ideia por ideia.
+- [`ferramentas/capturas.js`](ferramentas/capturas.js) tira de novo as capturas de tela deste README.
+
 ---
 
 <div align="center">
